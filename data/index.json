@@ -6,9 +6,9 @@
     "update_window": "10:30",
     "timezone": "Asia/Shanghai"
   },
-  "generated_at": "2026-11-30T11:59:17.802290+00:00",
+  "generated_at": "2026-11-30T23:29:24.539177+00:00",
   "timezone": "Asia/Shanghai",
-  "latest_date": "2026-11-30",
+  "latest_date": "2026-12-01",
   "total_papers": 663,
   "label_order": [
     "开源",
@@ -178,6 +178,13 @@
     }
   ],
   "dates": [
+    {
+      "date": "2026-12-01",
+      "count": 0,
+      "path": "data/papers/2026-12-01.json",
+      "labels": {},
+      "topics": {}
+    },
     {
       "date": "2026-11-30",
       "count": 0,
