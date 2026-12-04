@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-04T19:17:18.393494+00:00",
+  "timezone": "Asia/Shanghai",
+  "source": "arXiv",
+  "source_url": "https://arxiv.org/",
+  "query": "(cat:cs.CV OR cat:eess.IV OR cat:cs.AI OR cat:cs.LG OR cat:cs.MM OR cat:stat.ML) AND submittedDate:[202612050000 TO 202612052359]",
+  "total_fetched": 0,
+  "total_matched": 0,
+  "papers": []
+}
